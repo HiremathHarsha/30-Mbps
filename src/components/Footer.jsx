@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Instagram, Mail, Twitter } from "lucide-react";
 import { useRef, useEffect, useState } from "react";
-import vedioBG from "../assets/Cloud.MP4";
+import vedioBG from "../assets/Cloud.mp4";
 import Logo from "../assets/imgaes/logo4.gif";
 const Footer = () => {
   const videoRef = useRef(null);
