@@ -11,7 +11,7 @@ import {
   Shield,
   ArrowRight,
 } from "lucide-react";
-import Logo from "../assets/imgaes/Logo4.gif";
+import Logo from "../assets/imgaes/logo4.gif";
 
 const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
