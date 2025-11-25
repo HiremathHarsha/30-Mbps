@@ -218,17 +218,31 @@ function AnimationScroll() {
           }}
         />
 
-        <div
-          ref={headerRef}
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-[90%] sm:max-w-md md:max-w-2xl lg:max-w-3xl text-center z-10 px-4"
-        >
-          <h2 className="text-1xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 mb-2 md:mb-4 leading-tight">
-            The fastest way to manage your media on the cloud.
-          </h2>
-          <p className="text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl text-gray-600">
-            100% cloud-based. No device storage needed
-          </p>
-        </div>
+<div
+  ref={headerRef}
+  className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 
+             w-full max-w-[90%] sm:max-w-lg md:max-w-2xl lg:max-w-3xl 
+             text-center z-10 px-4"
+>
+  <h2 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4 leading-tight">
+    On-Demand Pickup
+  </h2>
+
+  <p className="text-sm sm:text-lg md:text-xl lg:text-2xl text-gray-700 mb-6 leading-snug">
+    Expert Technicians | Secure Digital Vault  | Fast Delivery
+  </p>
+
+  <div className="flex justify-center gap-4 mt-4 flex-wrap">
+    <button className="px-6 py-3 bg-black text-white rounded-xl text-sm sm:text-base hover:bg-gray-800 transition">
+      Schedule Pickup
+    </button>
+
+    <button className="px-6 py-3 bg-white text-black border border-gray-300 rounded-xl text-sm sm:text-base hover:bg-gray-100 transition">
+      Explore Services
+    </button>
+  </div>
+</div>
+
 
         {/* Floating Icons */}
         <div

@@ -59,7 +59,9 @@ const HowItWorks = () => {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          className="grid grid-cols-1 md:grid-cols-2 gap-6"
+          // className="grid grid-cols-1 md:grid-cols-2 gap-6"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6"
+
         >
           {/* Card 1 - Top Left - Upload with Folder Animation */}
           <motion.div
@@ -70,33 +72,37 @@ const HowItWorks = () => {
             className="relative bg-white rounded-3xl p-8 border border-gray-200 hover:border-gray-300 hover:shadow-xl transition-all duration-500 overflow-hidden min-h-[400px] flex flex-col"
           >
             {/* Animated Titles */}
-            <div className="relative h-24 mb-8 overflow-hidden">
-              <AnimatePresence mode="wait">
-                {hoveredCard !== "upload" ? (
-                  <motion.h1
-                    key="default"
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -20 }}
-                    transition={{ duration: 0.3 }}
-                    className="text-2xl font-bold text-gray-900 absolute"
-                  >
-                    Upload files <br /> on the fly
-                  </motion.h1>
-                ) : (
-                  <motion.h1
-                    key="hover"
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -20 }}
-                    transition={{ duration: 0.3 }}
-                    className="text-2xl font-bold text-blue-600 absolute"
-                  >
-                    ...and compress <br /> instantly
-                  </motion.h1>
-                )}
-              </AnimatePresence>
-            </div>
+          <div className="relative h-24 mb-8 overflow-hidden">
+            <AnimatePresence mode="wait">
+              {hoveredCard !== "upload" ? (
+                <motion.h1
+                  key="default"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -20 }}
+                  transition={{ duration: 0.3 }}
+                  className="text-2xl font-bold text-gray-900 absolute"
+                >
+                   Book Online <br />
+                  Select what you want to rescue
+                </motion.h1>
+              ) : (
+                <motion.h1
+                  key="hover"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -20 }}
+                  transition={{ duration: 0.3 }}
+                  className="text-l font-bold text-blue-600 absolute"
+                >
+                  Videos <br/> Files <br/> Documents & Scanning <br />
+                  Choose your pickup date and time
+                </motion.h1>
+              )}
+            </AnimatePresence>
+          </div>
+          
+
 
             <div className="relative h-48 mt-auto">
               <motion.div
@@ -187,8 +193,8 @@ const HowItWorks = () => {
                     exit={{ opacity: 0, y: -20 }}
                     className="text-2xl font-bold text-gray-900 absolute"
                   >
-                    We Compress on
-                    <br /> the cloud
+                    We Compress, Extract
+                    <br /> & upload your data
                   </motion.h1>
                 ) : (
                   <motion.h1
@@ -198,7 +204,7 @@ const HowItWorks = () => {
                     exit={{ opacity: 0, y: -20 }}
                     className="text-2xl font-bold text-purple-600 absolute"
                   >
-                    Zero CPU <br /> usage locally
+                    Your files are processed in our digital labs <br /> and uploaded into your 30Mbps vault
                   </motion.h1>
                 )}
               </AnimatePresence>
@@ -228,7 +234,7 @@ const HowItWorks = () => {
                   </motion.div>
                 </div>
                 <span className="text-xs text-gray-500 font-medium ml-2">
-                  We compression without losing clarity
+                 compression without losing clarity
                 </span>
               </div>
 
@@ -262,7 +268,7 @@ const HowItWorks = () => {
             onMouseEnter={() => setHoveredCard("enhance")}
             onMouseLeave={() => setHoveredCard(null)}
             whileHover={{ y: -6 }}
-            className="md:col-span-2 relative bg-white rounded-3xl p-8 border border-gray-200 hover:border-gray-300 hover:shadow-xl transition-all duration-500 overflow-hidden min-h-[300px]"
+             className="relative bg-white rounded-3xl p-8 border border-gray-200 hover:border-gray-300 hover:shadow-xl transition-all duration-500 overflow-hidden min-h-[400px] flex flex-col"
           >
             <div className="flex flex-col md:flex-row gap-8 h-full">
               {/* Left Content */}
@@ -276,9 +282,9 @@ const HowItWorks = () => {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -20 }}
-                        className="text-3xl font-bold text-gray-900 absolute"
+                        className="text-2xl font-bold text-gray-900 absolute"
                       >
-                        Download or <br /> store securely
+                        Access Everything in your  <br /> Digital vault
                       </motion.h1>
                     ) : (
                       <motion.h1
@@ -286,9 +292,9 @@ const HowItWorks = () => {
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         exit={{ opacity: 0, y: -20 }}
-                        className="text-3xl font-bold text-emerald-600 absolute"
+                        className="text-xl font-bold text-emerald-600 absolute"
                       >
-                        Access from <br /> anywhere
+                        View, download, share, or organize <br /> anywhere
                       </motion.h1>
                     )}
                   </AnimatePresence>
@@ -344,7 +350,7 @@ const HowItWorks = () => {
                     )}
                   </AnimatePresence>
                   <span className="text-sm font-medium text-gray-600">
-                    {hoveredCard === "enhance" ? "Complete" : "Processing"}
+                    {hoveredCard === "enhance" ? "Complete" : "Access"}
                   </span>
                 </motion.div>
 
@@ -376,27 +382,29 @@ const HowItWorks = () => {
                           animate={{ opacity: 1, y: 0 }}
                           transition={{ delay: 0.1 }}
                         >
-                          Export instantly
+                          View
                         </motion.span>{" "}
                         <motion.span
                           initial={{ opacity: 0, y: 10 }}
                           animate={{ opacity: 1, y: 0 }}
                           transition={{ delay: 0.2 }}
                         >
-                          or generate a one-click link
+                          Download
                         </motion.span>{" "}
                         <motion.span
                           initial={{ opacity: 0, y: 10 }}
                           animate={{ opacity: 1, y: 0 }}
                           transition={{ delay: 0.3 }}
                         >
-                          to share with your team or clients.
+                          or Share
                         </motion.span>
                       </motion.div>
                     )}
                   </AnimatePresence>
                 </div>
               </div>
+
+              
 
               <div className="flex-1 flex items-center justify-center">
                 <motion.div
@@ -406,47 +414,193 @@ const HowItWorks = () => {
                   }}
                   className="relative"
                 >
-                  {/* Download Icon Visualization */}
-                  <div className="w-32 h-32 bg-gradient-to-br from-emerald-50 to-emerald-100 rounded-3xl flex items-center justify-center relative overflow-hidden">
+                
+                 <div className="flex-1 flex items-center justify-center">
+                <motion.div
+                  animate={{
+                    scale: hoveredCard === "enhance" ? 1.05 : 1,
+                    rotate: hoveredCard === "enhance" ? 2 : 0,
+                  }}
+                  className="relative">
+                
+                  <div className="w-36 h-36 bg-gradient-to-br from-blue-50 to-blue-100 
+                  rounded-3xl flex items-center justify-center relative overflow-hidden shadow-inner">
+
                     <motion.div
+                      initial={{ scale: 1, opacity: 0.7 }}
                       animate={{
-                        y: hoveredCard === "enhance" ? [0, -10, 0] : 0,
+                        scale: hoveredCard === "enhance" ? 1.12 : 1,
+                        opacity: 1,
                       }}
-                      transition={{
-                        duration: 1,
-                        repeat: hoveredCard === "enhance" ? Infinity : 0,
-                      }}
+                      transition={{ duration: 0.6 }}
+                      className="absolute inset-0 flex items-center justify-center"
                     >
-                      <Download
-                        className="w-16 h-16 text-emerald-600"
-                        strokeWidth={2}
-                      />
+                      <motion.div
+                        animate={{
+                          rotate: hoveredCard === "enhance" ? [0, 20, -10, 0] : 0,
+                        }}
+                        transition={{
+                          duration: 2,
+                          repeat: hoveredCard === "enhance" ? Infinity : 0,
+                        }}
+                        className="w-20 h-20 rounded-full border-4 border-blue-400 bg-white shadow-md flex items-center justify-center"
+                      >
+                        <div className="w-6 h-6 bg-blue-400 rounded-full"></div>
+                      </motion.div>
                     </motion.div>
 
-                    {/* Animated particles */}
                     {hoveredCard === "enhance" &&
-                      [0, 1, 2].map((i) => (
+                      ["📷", "🎥", "📄"].map((icon, i) => (
                         <motion.div
                           key={i}
-                          initial={{ opacity: 0, y: 0 }}
+                          initial={{ opacity: 0, y: 40, scale: 0.6 }}
                           animate={{
                             opacity: [0, 1, 0],
-                            y: [0, 40],
+                            y: [40, -10, -40],
+                            scale: [0.6, 1, 0.6],
                           }}
                           transition={{
-                            duration: 1.5,
+                            duration: 2,
                             repeat: Infinity,
-                            delay: i * 0.3,
+                            delay: i * 0.5,
                           }}
-                          className="absolute top-1/2 left-1/2 w-2 h-2 bg-emerald-400 rounded-full"
-                          style={{ marginLeft: `${(i - 1) * 20}px` }}
+                          className="absolute text-2xl"
+                          style={{ left: `${30 + i * 35}%` }}
+                        >
+                          {icon}
+                        </motion.div>
+                      ))}
+
+                    {hoveredCard === "enhance" &&
+                      [0, 1, 2, 3].map((i) => (
+                        <motion.div
+                          key={i}
+                          initial={{ opacity: 0, y: 20 }}
+                          animate={{
+                            opacity: [0, 1, 0],
+                            y: [20, -10, -30],
+                          }}
+                          transition={{
+                            duration: 1.4,
+                            repeat: Infinity,
+                            delay: i * 0.2,
+                          }}
+                          className="absolute w-2 h-2 bg-blue-400 rounded-full"
+                          style={{
+                            left: `${40 + i * 10}%`,
+                          }}
                         />
                       ))}
                   </div>
                 </motion.div>
               </div>
+
+                </motion.div>
+              </div>
             </div>
           </motion.div>
+        {/* Card 4 – Techie Arrives at Your Door */}
+        <motion.div
+          variants={itemVariants}
+          onMouseEnter={() => setHoveredCard("techie")}
+          onMouseLeave={() => setHoveredCard(null)}
+          whileHover={{ y: -6 }}
+          className="relative bg-white rounded-3xl p-8 border border-gray-200 hover:border-gray-300 hover:shadow-xl transition-all duration-500 overflow-hidden min-h-[400px] flex flex-col"
+        >
+
+          {/* Animated Titles */}
+          <div className="relative h-24 mb-8 overflow-hidden">
+            <AnimatePresence mode="wait">
+              {hoveredCard !== "techie" ? (
+                <motion.h1
+                  key="default-techie"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -20 }}
+                  className="text-2xl font-bold text-gray-900 absolute"
+                >
+                  Techie Arrives at <br /> Your Door
+                </motion.h1>
+              ) : (
+                <motion.h1
+                  key="hover-techie"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -20 }}
+                  className="text-2xl font-bold text-indigo-600 absolute"
+                >
+                  Secure doorstep pickup <br /> with tracking
+                </motion.h1>
+              )}
+            </AnimatePresence>
+          </div>
+
+          {/* Animation Zone */}
+          <div className="relative mt-auto mb-6 h-32 flex items-end justify-between">
+
+            {/* Door */}
+            <motion.div
+              animate={{ opacity: hoveredCard === "techie" ? 1 : 0.7 }}
+              className="w-16 h-28 bg-gray-200 rounded-md border border-gray-300 shadow-inner flex items-center justify-center"
+            >
+              <div className="w-2 h-2 bg-gray-500 rounded-full" />
+            </motion.div>
+
+            {/* Techie walking  */}
+            <motion.div
+              initial={{ x: -40 }}
+              animate={{
+                x: hoveredCard === "techie" ? 20 : -40
+              }}
+              transition={{ type: "spring", stiffness: 120, damping: 12 }}
+              className="flex items-center space-x-3"
+            >
+              {/* Techie Avatar */}
+              <motion.div
+                animate={{
+                  y: hoveredCard === "techie" ? [-2, 2, -2] : 0,
+                }}
+                transition={{
+                  repeat: hoveredCard === "techie" ? Infinity : 0,
+                  duration: 1.6,
+                }}
+                className="w-14 h-14 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 shadow-lg border-2 border-white"
+              />
+
+              {/* Location pulse */}
+              <motion.div
+                animate={{
+                  scale: hoveredCard === "techie" ? [1, 1.2, 1] : 1,
+                  opacity: hoveredCard === "techie" ? [1, 0.6, 1] : 0.7,
+                }}
+                transition={{
+                  repeat: hoveredCard === "techie" ? Infinity : 0,
+                  duration: 1.4,
+                }}
+                className="w-6 h-6 bg-red-500 rounded-full shadow-md"
+              />
+            </motion.div>
+          </div>
+
+          {/* Secure Badge */}
+          <motion.div
+            animate={{
+              opacity: hoveredCard === "techie" ? 1 : 0.4,
+              scale: hoveredCard === "techie" ? 1 : 0.95
+            }}
+            className="inline-flex items-center gap-2 bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full text-xs font-medium mb-3"
+          >
+            <span className="w-2 h-2 bg-indigo-600 rounded-full animate-pulse" />
+            Chain-of-custody secure
+          </motion.div>
+
+          {/* Description */}
+          <p className="text-sm text-gray-600 leading-relaxed">
+            Our certified 30Mbps technician will collect your media/devices with secure 
+            chain-of-custody tracking at your doorstep.
+          </p>
+
+        </motion.div>
         </motion.div>
       </div>
     </section>
@@ -454,3 +608,4 @@ const HowItWorks = () => {
 };
 
 export default HowItWorks;
+

@@ -10,6 +10,9 @@ import {
   Zap,
   Shield,
   ArrowRight,
+  Folder,
+  RefreshCcw
+  
 } from "lucide-react";
 import Logo from "../assets/imgaes/logo4.gif";
 
@@ -19,44 +22,57 @@ const Navigation = () => {
 
   const navLinks = [{ href: "#how", label: "How it works" }];
 
-  const toolsData = [
-    {
-      icon: FileImage,
-      title: "IFile Compression",
-      description: "Shrink videos, images, docs — up to 95% smaller — with minimal quality loss.",
-      color: "#C4D9FF",
-    },
-    {
-      icon: FileVideo,
-      title: "Cloud Conversion",
-      description: "Convert MP4, MOV, MKV, PDF, JPG, DOC, and more instantly in the cloud.",
-      color: "#C5BAFF",
-    },
-    {
-      icon: FileText,
-      title: "Cloud Storage ",
-      description: "Store compressed files, create folders, share links, and manage clients.",
-      color: "#E8F9FF",
-    },
-    {
-      icon: File,
-      title: "Secure Transfer ",
-      description: "Send large files up to 20GB with end-to-end encryption.",
-      color: "#C4D9FF",
-    },
-    {
-      icon: Zap,
-      title: "Business Workspace ",
-      description: "Create team folders, invite members, track uploads, and manage permissions.",
-      color: "#C5BAFF",
-    },
-    {
-      icon: Shield,
-      title: "Automation API ",
-      description: "Integrate compression & cloud processing directly into your apps or CRM.",
-      color: "#E8F9FF",
-    },
-  ];
+const toolsData = [
+  {
+    id: 1,
+    icon: FileVideo,
+    title: "Videos & Photos Rescue",
+    color: "#C4D9FF",
+    description: (
+      <>
+        Convert old memories from <strong>CDs, DVDs, MiniDV tapes</strong>,
+        SD cards, old phones, and hard drives. Delivered digitally inside your vault.
+      </>
+    ),
+  },
+  {
+    id: 2,
+    icon: FileImage,
+    title: "Important Files Rescue",
+    color: "#C5BAFF",
+    description: (
+      <>
+        Digitize and compress <strong>work documents, PDFs, archives</strong>,
+        spreadsheets, legal files, and academic records.
+      </>
+    ),
+  },
+  {
+    id: 3,
+    icon: FileText,
+    title: "Document Scanning",
+    color: "#E8F9FF",
+    description: (
+      <>
+        We scan, process, OCR, and categorize your <strong>physical documents</strong>.
+        Perfect for institutes, offices, schools, and legal departments.
+      </>
+    ),
+  },
+  {
+    id: 4,
+    icon: RefreshCcw,
+    title: "Digital Refresh",
+    color: "#FFEFD6",
+    description: (
+      <>
+        Old files too large? Wrong format?  
+        We <strong>refresh + optimize</strong> them for modern devices.
+      </>
+    ),
+  },
+];
+
 
   return (
     <>
@@ -167,7 +183,7 @@ const Navigation = () => {
                                   </h4>
                                   <ArrowRight className="w-3 h-3 text-gray-400 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
                                 </div>
-                                <p className="text-xs text-gray-600 leading-relaxed mt-0.5 line-clamp-2">
+                                 <p className="text-xs text-gray-600 leading-relaxed mt-0.5 [&>strong]:font-bold">
                                   {tool.description}
                                 </p>
                               </div>

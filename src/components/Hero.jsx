@@ -19,7 +19,7 @@ import icon6 from "../assets/imgaes/wififinall.svg";
 
 const phrases = [
   {
-    text: "Extract",
+    text: "Digitalize",
     icons: [icon1, icon2, icon3],
   },
   {
@@ -27,11 +27,7 @@ const phrases = [
     icons: [icon4, icon5, icon6],
   },
   {
-    text: "Store",
-    icons: [icon1, icon3, icon5],
-  },
-  {
-    text: "At 30Mbps",
+    text: "Secure",
     icons: [icon1, icon3, icon5],
   },
 ];
@@ -152,10 +148,10 @@ const Hero = () => {
               </AnimatePresence>
             </div>
 
-            <span className="text-gray-800">don't have</span>
+            <span className="text-gray-800">your data</span>
           </div>
 
-          <div>to start from scratch</div>
+          <div>All at your Doorstep</div>
         </motion.h1>
 
         <motion.p
@@ -164,8 +160,7 @@ const Hero = () => {
           transition={{ delay: 0.2 }}
           className="text-base sm:text-lg md:text-xl text-gray-600 max-w-xl mx-auto mb-8"
         >
-          Your all-in-one cloud & compression workspace to upload, shrink,
-          manage, and share files—without losing quality.
+         From old CDs to hard drives to office documents — 30Mbps rescues, compresses, extracts, and secures your data in a private cloud vault. 
         </motion.p>
 
         {/* Button */}

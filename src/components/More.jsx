@@ -66,7 +66,7 @@ const MoreSection = () => {
             Bring the files. We'll bring the compression
           </p>
 
-          {/* CTA Button */}
+
           <motion.a
             href="/"
             target="_blank"
@@ -75,7 +75,7 @@ const MoreSection = () => {
             whileTap={{ scale: 0.98 }}
             className="inline-flex items-center gap-3 px-10 py-4 bg-gray-900 hover:bg-gray-800 text-white rounded-full font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300 group relative overflow-hidden"
           >
-            {/* Subtle shimmer effect */}
+
             <motion.div
               className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"
               animate={{

@@ -11,6 +11,7 @@ import Interactive from './components/Paralax'
 import AboutSection from './components/Problem'
 import AnimationScroll from './components/ui/ScrollAnimation'
 import HowItWorks from './components/Works'
+import Contact from './components/Contact'
 import { BrowserRouter as Router, Routes,Route } from 'react-router-dom'
 
 
@@ -38,8 +39,8 @@ function App() {
                 <HowItWorks />
                 <Interactive />
                 <FAQ/>
-                <MoreSection />
-                
+                {/* <MoreSection /> */}
+                <Contact/>
                 <Footer />
                 
               </>

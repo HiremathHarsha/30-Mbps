@@ -1,35 +1,29 @@
 "use client";
 import { motion } from "framer-motion";
-import { Zap, Users, Globe, Shield } from "lucide-react";
+import { Disc, Archive, Cloud } from "lucide-react";
 
 const AboutSection = () => {
   const features = [
     {
-      icon: Zap,
-      title: "Zero Learning Curve",
-      description: "Just upload → compress → download. No complicated tools.",
+      icon: Disc,
+      title: "Extraction Services",
+      description:
+        "We extract data from any legacy media or device: CDs, DVDs, MiniDV tapes, old phones, SD cards, pen drives, hard drives, and old office systems.",
       color: "#C4D9FF",
     },
     {
-      icon: Shield,
-      title: "High Quality Results ",
+      icon: Archive,
+      title: "Compression Services",
       description:
-        "Your videos and images stay sharp, clean, and smooth — even after 90% compression.",
-      color: "#C5BAFF",
-    },
-    {
-      icon: Globe,
-      title: "Blazing Cloud Performance",
-      description:
-        "No slow devices. No processing delays. Everything runs on powerful cloud servers. ",
+        "We compress large files, videos, office documents, and archives to reduce space and improve transfer speeds — perfect for homes, offices, institutes, businesses, Legal & corporate records, photographers & studios.",
       color: "#E8F9FF",
     },
     {
-      icon: Users,
-      title: "Unlimited Projects ",
+      icon: Cloud,
+      title: "30Mbps Cloud Storage Vault",
       description:
-        "Organize files into folders, create workspaces, and share everything easily.",
-      color: "#C4D9FF",
+        "Once rescued data is stored securely inside your private 30MBPS vault — secure cloud storage accessible 24/7. Shared Albums, recent files, categorized folders, auto backup, and AES-256 encryption.",
+      color: "#C5BAFF",
     },
   ];
 
@@ -66,26 +60,20 @@ const AboutSection = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <motion.div
-            initial={{ scale: 0 }}
-            whileInView={{ scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, type: "spring" }}
-            className="inline-flex items-center justify-center w-16 h-16 rounded-2xl mb-6"
-            style={{ backgroundColor: "#C4D9FF" }}
-          >
-            <Zap className="w-8 h-8 text-gray-700" />
-          </motion.div>
-
           <h2 className="text-4xl md:text-5xl lg:text-6xl mb-6">
-            Why people love us
+            What We Do
           </h2>
-          <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto">
-            No lag. No quality drop. Just pure productivity.
+
+          <h3 className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto mb-4">
+            Your Personal & Business Data — Transformed into a Digital Vault
+          </h3>
+
+          <p className="text-xl md:text-s text-gray-600 max-w-3xl mx-auto" >
+            At 30Mbps, we provide a complete end-to-end digital rescue service: 
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 cursor-pointer">
           {features.map((feature, index) => (
             <motion.div
               key={index}
@@ -100,12 +88,11 @@ const AboutSection = () => {
                 className="w-14 h-14 rounded-xl flex items-center justify-center mb-5"
                 style={{ backgroundColor: feature.color }}
               >
-                <feature.icon
-                  className="w-7 h-7 text-gray-700"
-                  strokeWidth={2}
-                />
+                <feature.icon className="w-7 h-7 text-gray-700" strokeWidth={2} />
               </div>
+
               <h3 className="text-xl mb-3">{feature.title}</h3>
+
               <p className="text-gray-600 leading-relaxed">
                 {feature.description}
               </p>
@@ -118,3 +105,4 @@ const AboutSection = () => {
 };
 
 export default AboutSection;
+
